@@ -1,0 +1,13 @@
+{
+  "name": "page-grabber",
+  "author": "yamen",
+  "title": "Page Grabber",
+  "description": "يستخرج رابط الملف الحقيقي من صفحة التحميل",
+  "version": "1.0.0",
+  "scripts": [
+    { "event": "onResolve", "match": { "urls": ["*://*/*"] }, "entry": "index.js" }
+  ],
+  "settings": [
+    { "name": "cookie", "title": "Cookie (اختياري)", "description": "للمواقع التي تحتاج تسجيل دخول", "type": "string" }
+  ]
+}
